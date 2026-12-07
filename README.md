@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Sujay S Pattar 👋
 
-<!--
-**sujaysp/sujaysp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Product Associate | AI & Machine Learning | Python Developer
 
-Here are some ideas to get you started:
+I'm interested in building practical technology solutions at the intersection of **Product, AI, and Engineering**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring emerging technologies, developing intelligent applications, and turning technical ideas into useful products.
+
+### 🚀 Areas of Interest
+- Artificial Intelligence & Machine Learning
+- Generative AI and RAG-based applications
+- Computer Vision and Edge AI
+- Product Development and Innovation
+- Python Development and Automation
+
+### 🛠️ Tech Stack
+
+**Languages:** Python, C, JavaScript, Dart
+
+**AI/ML:** Pandas, NumPy, OpenCV, Scikit-learn, YOLO, TensorFlow
+
+**Frameworks:** Flask, FastAPI, Flutter, Dash
+
+**Databases:** MySQL, MongoDB, SQLite
+
+**Tools:** Git, GitHub, VS Code, Google Colab, NVIDIA Jetson Orin Nano
+
+### 🌟 Featured Projects
+
+**[Customer Data Cleaner](https://github.com/sujaysp/customer-data-cleaner)**
+
+A Python application that cleans CSV and Excel customer datasets, removes duplicate email addresses, standardises customer information, and generates formatted Excel reports.
+
+**Technologies:** Python, Pandas, openpyxl
+
+### 💼 Experience
+- **Product Associate — Brandspyre**
+- **Generative AI Intern — CampusPe**
+- **Intern — Hindustan Aeronautics Limited (HAL)**
+
+### 📫 Connect With Me
+- GitHub: [@sujaysp](https://github.com/sujaysp)
+- LinkedIn: Add your LinkedIn profile URL here
