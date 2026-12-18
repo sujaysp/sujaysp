@@ -40,4 +40,4 @@ A Python application that cleans CSV and Excel customer datasets, removes duplic
 
 ### 📫 Connect With Me
 - GitHub: [@sujaysp](https://github.com/sujaysp)
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: https://www.linkedin.com/in/sujaysp/
